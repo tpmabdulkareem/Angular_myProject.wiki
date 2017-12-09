@@ -23,7 +23,7 @@ ng serve
 ### Navigate to http://localhost:4200/. The app will automatically reload if you change any of the source files.
 ## Final outpput at http://localhost:4200/
 
-![output](Angular Trial.JPG)
+![output](https://github.com/tpmabdulkareem/Angular_myProject/raw/master/Angular%20Trial.JPG)
 
 
 
