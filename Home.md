@@ -13,11 +13,15 @@ npm install -g @angular/cli
 Generating and serving an Angular project via a development server Create and run a new project:
 
 ```bash
-ng new my-project
-cd my-project
+ng new myProject
+cd myProject
 ng serve
 
 ```
 
 
 ### Navigate to http://localhost:4200/. The app will automatically reload if you change any of the source files.
+
+
+
+
